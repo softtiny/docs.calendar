@@ -8,6 +8,7 @@
 ---
 
 - [YEAR 2026]()
+  - [2026-12-Zigzag conversion Row Simulation](./2026/12-Zigzag-conversion-Row-Simulation.md)
   - [2026-11-Median of Two Sorted Arrays of Different Sizes](./2026/11-Median-of-Two-Sorted-Arrays-of-Different-Sizes.md)
   - [2026-10-Add Two Numbers](./2026/10-addTwoNumbers.md)
   - [2026-09-Three Sum](./2026/09-ThreeSumSort.md)

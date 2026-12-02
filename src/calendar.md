@@ -6,7 +6,8 @@ gantt
     dateFormat MM-DD
     axisFormat %B
     section Year-2026
-        Median of Two Sorted Arrays of Different Sizes: active, 11-01, 30d
+        Zigzag conversion Row Simulation: active, 12-01, 31d
+        Median of Two Sorted Arrays of Different Sizes: 11-01, 30d
         add Two Numbers: 10-01, 31d
         Three Sum: 09-01, 30d
         Two Sum: 08-01, 31d
