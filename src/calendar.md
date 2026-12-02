@@ -5,6 +5,8 @@ gantt
     title Calendar Months
     dateFormat MM-DD
     axisFormat %B
+    section Year-2027
+        Zigzag conversion Cycle Math: active, 01-01, 31d
     section Year-2026
         Zigzag conversion Row Simulation: active, 12-01, 31d
         Median of Two Sorted Arrays of Different Sizes: 11-01, 30d
